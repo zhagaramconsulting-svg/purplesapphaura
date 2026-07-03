@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The Big Buddha statue of Phuket on a hilltop">
+  <defs>
+    <linearGradient id="bbSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a6ea8"/><stop offset="100%" stop-color="#dce8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bbSky)"/>
+  <path d="M0 380 C200 320 300 400 500 350 C650 320 750 380 800 360 L800 450 0 450 Z" fill="#7a8f6a"/>
+  <g fill="#f2efe8">
+    <path d="M340 220 C340 180 460 180 460 220 C480 240 480 300 460 320 L340 320 C320 300 320 240 340 220 Z"/>
+    <circle cx="400" cy="200" r="42"/>
+    <path d="M330 320 L470 320 480 420 320 420 Z"/>
+    <path d="M290 420 L510 420 500 460 300 460 Z"/>
+  </g>
+  <circle cx="400" cy="150" r="8" fill="#f2efe8"/>
+  <g fill="#5c6a4f" opacity="0.8">
+    <ellipse cx="150" cy="440" rx="60" ry="24"/>
+    <ellipse cx="670" cy="450" rx="70" ry="26"/>
+  </g>
+</svg>

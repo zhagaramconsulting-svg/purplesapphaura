@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Emerald Pool surrounded by jungle">
+  <defs>
+    <linearGradient id="epgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e5a4e"/><stop offset="100%" stop-color="#1c8c72"/>
+    </linearGradient>
+    <radialGradient id="epgPool" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#5be0c8"/><stop offset="100%" stop-color="#0f7d6a"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#epgSky)"/>
+  <path d="M0 180 C200 120 300 220 500 160 C650 120 750 180 800 150 L800 320 0 320 Z" fill="#0c4a40"/>
+  <ellipse cx="400" cy="430" rx="360" ry="150" fill="url(#epgPool)"/>
+  <ellipse cx="400" cy="380" rx="180" ry="40" fill="#ffffff" opacity="0.25"/>
+  <g fill="#083a32">
+    <ellipse cx="80" cy="400" rx="90" ry="50"/>
+    <ellipse cx="720" cy="420" rx="100" ry="55"/>
+  </g>
+</svg>

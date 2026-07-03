@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Golden temple stairway rising into the sky">
+  <defs>
+    <linearGradient id="spSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c123f"/>
+      <stop offset="55%" stop-color="#6e3168"/>
+      <stop offset="100%" stop-color="#c98a56"/>
+    </linearGradient>
+    <linearGradient id="spGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4d998"/>
+      <stop offset="100%" stop-color="#b8862f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#spSky)"/>
+  <circle cx="400" cy="330" r="150" fill="#f4d998" opacity="0.18"/>
+  <g fill="#20102e">
+    <path d="M120 620 L680 620 640 660 160 660 Z"/>
+    <path d="M160 660 L640 660 610 700 190 700 Z"/>
+    <path d="M190 700 L610 700 585 745 215 745 Z"/>
+    <path d="M215 745 L585 745 560 795 240 795 Z"/>
+  </g>
+  <g fill="url(#spGold)">
+    <rect x="370" y="150" width="60" height="130" rx="6"/>
+    <path d="M340 150 L460 150 400 90 Z"/>
+    <circle cx="400" cy="70" r="14"/>
+    <path d="M330 280 L470 280 450 320 350 320 Z"/>
+  </g>
+  <g fill="#3a1a4a">
+    <rect x="360" y="320" width="80" height="500"/>
+    <path d="M340 320 L460 320 440 360 360 360 Z"/>
+  </g>
+  <g stroke="#f4d998" stroke-width="3" stroke-opacity="0.5">
+    <line x1="150" y1="850" x2="650" y2="850"/>
+    <line x1="130" y1="900" x2="670" y2="900"/>
+  </g>
+  <circle cx="405" cy="770" r="10" fill="#2c123f"/>
+  <rect x="398" y="778" width="14" height="26" fill="#2c123f"/>
+</svg>

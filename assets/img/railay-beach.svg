@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Railay Beach limestone cliffs and longtail boats">
+  <defs>
+    <linearGradient id="rbSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a6b8f"/><stop offset="100%" stop-color="#bfe6ea"/>
+    </linearGradient>
+    <linearGradient id="rbSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3fb6c4"/><stop offset="100%" stop-color="#0f7a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#rbSky)"/>
+  <path d="M0 260 L60 140 130 260 200 120 270 260 340 160 400 260 Z" fill="#1c4f5e"/>
+  <path d="M420 260 L500 130 580 260 650 150 720 260 800 180 800 300 420 300 Z" fill="#164556"/>
+  <rect x="0" y="300" width="800" height="150" fill="url(#rbSea)"/>
+  <path d="M0 450 C300 420 500 470 800 440 L800 600 0 600 Z" fill="#e8c79a"/>
+  <g fill="#12303a">
+    <path d="M120 420 c40 30 220 30 260 0 l-20 15 c-30 12 -190 12 -220 0 z"/>
+    <line x1="180" y1="420" x2="150" y2="350" stroke="#12303a" stroke-width="4"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.4" stroke-width="3">
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+  </g>
+</svg>

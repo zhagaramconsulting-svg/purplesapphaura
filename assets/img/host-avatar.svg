@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Portrait illustration of Dr. Manjari Anandan">
+  <defs>
+    <linearGradient id="haBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8e2fb0"/><stop offset="100%" stop-color="#4a1942"/>
+    </linearGradient>
+    <linearGradient id="haRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0b96a"/><stop offset="100%" stop-color="#b8862f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#haBg)"/>
+  <circle cx="200" cy="200" r="188" fill="none" stroke="url(#haRing)" stroke-width="6"/>
+  <g fill="#f4e6f0">
+    <path d="M200 330 C120 330 90 300 90 300 C95 230 130 190 200 190 C270 190 305 230 310 300 C310 300 280 330 200 330 Z"/>
+    <circle cx="200" cy="140" r="66"/>
+  </g>
+  <path d="M138 120 C138 80 262 80 262 120 C262 96 238 104 200 100 C162 104 138 96 138 120 Z" fill="#3d1e14"/>
+  <text x="200" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#e0b96a" opacity="0.9">MA</text>
+</svg>

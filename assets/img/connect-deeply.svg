@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Colorful old town shophouse street">
+  <defs>
+    <linearGradient id="cdSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c6e8f"/>
+      <stop offset="100%" stop-color="#bfe0ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#cdSky)"/>
+  <rect x="0" y="560" width="800" height="440" fill="#8a7358"/>
+  <g>
+    <rect x="30" y="330" width="150" height="260" fill="#c9506a"/>
+    <rect x="190" y="290" width="150" height="300" fill="#e0a740"/>
+    <rect x="350" y="350" width="140" height="240" fill="#4a8f8a"/>
+    <rect x="500" y="300" width="150" height="290" fill="#c9506a"/>
+    <rect x="660" y="340" width="140" height="250" fill="#7857a0"/>
+  </g>
+  <g fill="#ffffff" opacity="0.85">
+    <rect x="55" y="380" width="34" height="46" rx="3"/>
+    <rect x="120" y="380" width="34" height="46" rx="3"/>
+    <rect x="215" y="340" width="34" height="46" rx="3"/>
+    <rect x="280" y="340" width="34" height="46" rx="3"/>
+    <rect x="375" y="400" width="34" height="46" rx="3"/>
+    <rect x="525" y="350" width="34" height="46" rx="3"/>
+    <rect x="590" y="350" width="34" height="46" rx="3"/>
+    <rect x="685" y="390" width="34" height="46" rx="3"/>
+  </g>
+  <g fill="#3c2d1e">
+    <rect x="20" y="320" width="170" height="16"/>
+    <rect x="180" y="280" width="170" height="16"/>
+    <rect x="340" y="340" width="160" height="16"/>
+    <rect x="490" y="290" width="170" height="16"/>
+    <rect x="650" y="330" width="160" height="16"/>
+  </g>
+  <g stroke="#e0a740" stroke-width="4">
+    <path d="M0 300 Q400 260 800 300" fill="none"/>
+  </g>
+  <g fill="#c9506a">
+    <path d="M40 296 l16 16 -16 16 -16 -16 Z"/>
+    <path d="M140 288 l16 16 -16 16 -16 -16 Z"/>
+    <path d="M240 280 l16 16 -16 16 -16 -16 Z"/>
+    <path d="M340 278 l16 16 -16 16 -16 -16 Z"/>
+    <path d="M440 280 l16 16 -16 16 -16 -16 Z"/>
+    <path d="M540 285 l16 16 -16 16 -16 -16 Z"/>
+    <path d="M640 292 l16 16 -16 16 -16 -16 Z"/>
+    <path d="M740 298 l16 16 -16 16 -16 -16 Z"/>
+  </g>
+  <rect x="0" y="590" width="800" height="10" fill="#5c4a35"/>
+</svg>

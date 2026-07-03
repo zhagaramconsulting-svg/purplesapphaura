@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Tiger Cave Temple stairway to a golden stupa">
+  <defs>
+    <linearGradient id="tctSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a1a4a"/><stop offset="100%" stop-color="#c98a56"/>
+    </linearGradient>
+    <linearGradient id="tctGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4d998"/><stop offset="100%" stop-color="#b8862f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#tctSky)"/>
+  <path d="M0 260 C150 210 250 280 400 240 C550 200 650 260 800 230 L800 400 0 400 Z" fill="#12261a"/>
+  <g fill="url(#tctGold)">
+    <rect x="370" y="70" width="60" height="90"/>
+    <path d="M340 70 L460 70 400 20 Z"/>
+    <circle cx="400" cy="10" r="10"/>
+    <path d="M330 160 L470 160 450 195 350 195 Z"/>
+  </g>
+  <rect x="365" y="195" width="70" height="180" fill="#3a2414"/>
+  <g fill="#241a12">
+    <path d="M320 375 L480 375 470 400 330 400 Z"/>
+    <path d="M330 400 L470 400 460 425 340 425 Z"/>
+    <path d="M340 425 L460 425 450 450 350 450 Z"/>
+    <path d="M350 450 L450 450 440 475 360 475 Z"/>
+    <path d="M360 475 L440 475 430 500 370 500 Z"/>
+    <path d="M370 500 L430 500 420 525 380 525 Z"/>
+  </g>
+</svg>

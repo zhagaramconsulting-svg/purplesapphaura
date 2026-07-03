@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Palm trees silhouetted against a beach sunset">
+  <defs>
+    <linearGradient id="epSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d1550"/>
+      <stop offset="45%" stop-color="#c2597a"/>
+      <stop offset="100%" stop-color="#f6c778"/>
+    </linearGradient>
+    <radialGradient id="epSun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff0cf"/>
+      <stop offset="100%" stop-color="#fff0cf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#epSky)"/>
+  <circle cx="400" cy="480" r="220" fill="url(#epSun)"/>
+  <circle cx="400" cy="480" r="90" fill="#fff0cf"/>
+  <rect x="0" y="620" width="800" height="60" fill="#a8395f" opacity="0.5"/>
+  <rect x="0" y="660" width="800" height="340" fill="#241033"/>
+  <g stroke="#fff0cf" stroke-opacity="0.3" stroke-width="4">
+    <line x1="0" y1="700" x2="800" y2="700"/>
+    <line x1="0" y1="740" x2="800" y2="740"/>
+  </g>
+  <g fill="#180a22">
+    <path d="M150 700 C140 560 170 460 200 420 C210 470 200 560 210 700 Z"/>
+    <path d="M200 430 C140 400 100 420 70 460 C130 450 170 450 200 460 Z"/>
+    <path d="M200 430 C260 400 300 430 320 470 C260 450 220 450 200 460 Z"/>
+    <path d="M200 430 C170 380 180 340 210 310 C220 360 210 400 205 430 Z"/>
+    <path d="M200 430 C150 400 130 360 140 320 C170 350 195 390 205 425 Z"/>
+    <path d="M200 430 C250 400 270 360 260 320 C230 350 205 390 200 425 Z"/>
+  </g>
+  <g fill="#140819">
+    <path d="M600 720 C592 620 615 550 640 520 C648 555 640 620 648 720 Z"/>
+    <path d="M640 528 C598 508 570 522 550 550 C592 542 620 542 640 550 Z"/>
+    <path d="M640 528 C682 508 710 528 725 555 C685 545 655 545 640 550 Z"/>
+  </g>
+</svg>

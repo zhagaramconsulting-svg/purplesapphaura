@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Woman sitting on a beach looking at limestone islands at sunrise">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a1550"/>
+      <stop offset="38%" stop-color="#8a3a72"/>
+      <stop offset="62%" stop-color="#e2916a"/>
+      <stop offset="100%" stop-color="#f6cf8e"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3d6" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#f6cf8e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f6cf8e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c4a72"/>
+      <stop offset="100%" stop-color="#2c1440"/>
+    </linearGradient>
+    <linearGradient id="islandFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b3468"/>
+      <stop offset="100%" stop-color="#4a2452"/>
+    </linearGradient>
+    <linearGradient id="islandNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d1a40"/>
+      <stop offset="100%" stop-color="#25102e"/>
+    </linearGradient>
+    <linearGradient id="sandGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8c79a"/>
+      <stop offset="100%" stop-color="#caa06e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1100" fill="url(#sky)"/>
+  <circle cx="1180" cy="360" r="260" fill="url(#sun)"/>
+  <circle cx="1180" cy="360" r="90" fill="#fdeecb"/>
+
+  <!-- far islands -->
+  <path d="M0 560 L120 480 220 540 340 470 460 550 600 500 720 560 800 520 800 620 0 620 Z" fill="url(#islandFar)" opacity="0.75"/>
+  <path d="M900 560 L1020 470 1140 545 1260 460 1400 540 1600 500 1600 630 900 630 Z" fill="url(#islandFar)" opacity="0.75"/>
+
+  <!-- near islands -->
+  <path d="M0 640 L100 560 230 630 380 540 520 640 700 580 800 650 800 700 0 700 Z" fill="url(#islandNear)"/>
+  <path d="M950 650 L1080 560 1220 640 1380 550 1550 640 1600 610 1600 700 950 700 Z" fill="url(#islandNear)"/>
+
+  <!-- sea -->
+  <rect x="0" y="660" width="1600" height="220" fill="url(#sea)"/>
+  <g stroke="#f6cf8e" stroke-opacity="0.35" stroke-width="3">
+    <line x1="0" y1="700" x2="1600" y2="700"/>
+    <line x1="0" y1="740" x2="1600" y2="740"/>
+    <line x1="0" y1="780" x2="1600" y2="780"/>
+    <line x1="0" y1="820" x2="1600" y2="820"/>
+  </g>
+
+  <!-- longtail boat -->
+  <g transform="translate(1140,700)">
+    <path d="M0 30 C40 55 220 55 260 25 L240 40 C210 50 40 50 15 38 Z" fill="#1c0d28"/>
+    <line x1="60" y1="30" x2="30" y2="-60" stroke="#1c0d28" stroke-width="4"/>
+    <line x1="10" y1="-40" x2="90" y2="-15" stroke="#1c0d28" stroke-width="3"/>
+  </g>
+
+  <!-- sand foreground -->
+  <path d="M0 880 C300 820 500 940 800 870 C1100 810 1350 900 1600 850 L1600 1100 0 1100 Z" fill="url(#sandGrad)"/>
+
+  <!-- woman silhouette, seated, back to viewer -->
+  <g transform="translate(430,760)" fill="#241130">
+    <ellipse cx="0" cy="230" rx="150" ry="26" fill="#1c0d28" opacity="0.25"/>
+    <path d="M-70 220 C-90 160 -80 90 -40 70 L40 70 C80 90 90 160 70 220 C40 240 -40 240 -70 220 Z"/>
+    <circle cx="0" cy="20" r="34"/>
+    <path d="M-34 8 C-40 -10 -20 -28 0 -28 C20 -28 40 -10 34 8 C30 30 -30 30 -34 8 Z"/>
+    <path d="M-70 90 C-100 110 -110 150 -95 165 C-80 150 -65 120 -55 100 Z"/>
+    <path d="M70 90 C100 110 110 150 95 165 C80 150 65 120 55 100 Z"/>
+  </g>
+
+  <!-- birds -->
+  <g stroke="#3d1a40" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M760 220 q18 -16 36 0 q18 -16 36 0"/>
+    <path d="M840 260 q14 -13 28 0 q14 -13 28 0"/>
+  </g>
+</svg>

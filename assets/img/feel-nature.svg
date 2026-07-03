@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Emerald waterfall in the jungle">
+  <defs>
+    <linearGradient id="fnSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f5c52"/>
+      <stop offset="100%" stop-color="#123a3f"/>
+    </linearGradient>
+    <linearGradient id="fnFall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eaf7f2" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#bfe3d6" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="fnPool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f9c8a"/>
+      <stop offset="100%" stop-color="#0d4a45"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#fnSky)"/>
+  <path d="M0 260 C150 200 250 300 400 240 C550 190 650 260 800 220 L800 500 0 500 Z" fill="#166b5e" opacity="0.85"/>
+  <path d="M0 360 C180 320 260 400 420 350 C560 310 680 380 800 340 L800 560 0 560 Z" fill="#0f5147" opacity="0.9"/>
+  <rect x="330" y="80" width="150" height="520" fill="url(#fnFall)"/>
+  <rect x="300" y="90" width="40" height="500" fill="#eaf7f2" opacity="0.5"/>
+  <rect x="470" y="120" width="30" height="460" fill="#eaf7f2" opacity="0.4"/>
+  <ellipse cx="400" cy="700" rx="380" ry="230" fill="url(#fnPool)"/>
+  <ellipse cx="400" cy="640" rx="200" ry="60" fill="#eaf7f2" opacity="0.25"/>
+  <g fill="#0a332e">
+    <ellipse cx="120" cy="640" rx="90" ry="40"/>
+    <ellipse cx="700" cy="660" rx="110" ry="46"/>
+  </g>
+  <g stroke="#eaf7f2" stroke-opacity="0.4" stroke-width="3">
+    <path d="M100 760 Q400 800 700 760"/>
+    <path d="M60 820 Q400 870 740 820"/>
+  </g>
+</svg>

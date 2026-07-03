@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Natural hot springs pools in the forest">
+  <defs>
+    <linearGradient id="hsSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f4d4a"/><stop offset="100%" stop-color="#3d7a70"/>
+    </linearGradient>
+    <linearGradient id="hsPool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8fd8c8"/><stop offset="100%" stop-color="#2f8a78"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#hsSky)"/>
+  <path d="M0 200 C200 160 300 230 500 190 C650 160 750 210 800 190 L800 340 0 340 Z" fill="#1a3c38"/>
+  <g fill="#173a34">
+    <ellipse cx="230" cy="440" rx="180" ry="90"/>
+    <ellipse cx="560" cy="460" rx="200" ry="95"/>
+  </g>
+  <ellipse cx="230" cy="440" rx="140" ry="60" fill="url(#hsPool)"/>
+  <ellipse cx="560" cy="460" rx="160" ry="65" fill="url(#hsPool)"/>
+  <g stroke="#eaf7f2" stroke-opacity="0.55" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M180 360 C170 320 200 300 190 260"/>
+    <path d="M240 350 C230 310 260 290 250 250"/>
+    <path d="M520 380 C510 340 540 320 530 280"/>
+    <path d="M600 370 C590 330 620 310 610 270"/>
+  </g>
+</svg>
